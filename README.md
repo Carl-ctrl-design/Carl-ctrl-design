@@ -1,178 +1,76 @@
-<div align="center">
+<img src="banner.svg" alt="Carlton Waiti, financial analyst in Nairobi. I test what sits behind the reported numbers." width="100%">
 
-# CARLTON WAITI
+<p align="center">
+<a href="https://carl-ctrl-design.github.io/"><b>Portfolio</b></a> &nbsp;|&nbsp;
+<a href="https://www.linkedin.com/in/carlton-waiti/"><b>LinkedIn</b></a> &nbsp;|&nbsp;
+<a href="mailto:carltonwaiti150@gmail.com"><b>Email</b></a>
+</p>
 
-### FINANCIAL ANALYST · ECONOMICS · DATA · TECHNOLOGY
+## The case files
 
-**I read businesses through their numbers — and build the analytical systems that make those numbers useful.**
-
-Nairobi, Kenya
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-172B46?style=for-the-badge)](https://carl-ctrl-design.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-365B73?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlton-waiti/)
-[![Email](https://img.shields.io/badge/CONTACT-C6A46A?style=for-the-badge&logo=minutemailer&logoColor=172B46)](mailto:carltonwaiti150@gmail.com)
-
-</div>
+| File | The question | Status |
+|:--:|:--|:--:|
+| 01 | What changed inside Safaricom between FY2015 and FY2025? | Complete |
+| 02 | Where do e-commerce orders, delivery and customer reviews meet? | Complete |
+| 03 | What is a defensible value range for East African Breweries (EABL)? | In progress |
 
 ---
 
-<div align="center">
+## File 01: Safaricom, a decade of audited results
 
-**THE LENS** &nbsp; FINANCIAL PERFORMANCE &nbsp; / &nbsp; COMMERCIAL REALITY &nbsp; / &nbsp; DECISION SYSTEMS
+<a href="https://github.com/Carl-ctrl-design/safaricom-powerbi-dashboard"><img src="https://github.com/Carl-ctrl-design/safaricom-powerbi-dashboard/raw/main/screenshots/page1.png" alt="Safaricom executive summary dashboard" width="100%"></a>
 
-</div>
+**Three things the numbers forced me to explain**
 
-I am interested in what sits behind a business's reported performance: the revenue mix, cost structure, customer behaviour, operating constraints and financial choices that explain the result.
+1. A hyperinflation accounting gain from Ethiopia (IAS 29, the rule for very high inflation).
+2. The M-PESA fee waiver period during COVID.
+3. A jump in capital spending in FY2022.
 
-My work sits at the intersection of **financial analysis and analytical execution**. Economics gives me a way to frame the question; finance gives me a language for performance; SQL, Excel and Power BI help me examine the evidence and communicate what it says.
+[Open the dashboard](https://github.com/Carl-ctrl-design/safaricom-powerbi-dashboard) · [Read the SQL](https://github.com/Carl-ctrl-design/safaricom_sql_financial_analysis)
 
-I do not see dashboards as the end product. The useful work is asking the right question, building a defensible analysis and making the implications clear.
+---
 
-## 01 / Selected investigations
+## File 02: Olist, orders to reviews
 
-A selection of projects where I have applied financial, commercial and operational analysis.
+<a href="https://github.com/Carl-ctrl-design/olist-powerbi-dashboard"><img src="https://github.com/Carl-ctrl-design/olist-powerbi-dashboard/raw/main/screenshots/01.png" alt="Olist executive overview dashboard" width="100%"></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Orders | On-time delivery | Average review |
+|:--:|:--:|:--:|
+| **99K** | **91.89%** | **4.09 / 5** |
 
-**01 — SAFARICOM PLC**
+**What showed up:** late deliveries lined up with low review scores. That is a link, not proof of cause.
 
-### Financial performance, FY2015–FY2025
+[Open the dashboard](https://github.com/Carl-ctrl-design/olist-powerbi-dashboard) · [Read the SQL](https://github.com/Carl-ctrl-design/olist-sql-analysis-project)
 
-A decade of company performance examined through revenue composition, profitability, cash flow and management guidance.
+---
 
-**The analytical angle:** understanding how the shape of the business and its financial performance changed over time.
+## File 03: EABL valuation (in progress)
 
-**Stack:** PostgreSQL · Power BI · DAX
+```mermaid
+flowchart LR
+    A[Company statements] --> B[Checked history]
+    B --> C[Forecast]
+    C --> D[Cash flow valuation]
+    C --> E[Peer comparison]
+    D --> F[Value range and what moves it]
+    E --> F
+```
 
-[Explore the dashboard →](https://github.com/Carl-ctrl-design/safaricom-powerbi-dashboard)
+No result is published until the model is complete and checked.
 
-[Explore the SQL analysis →](https://github.com/Carl-ctrl-design/safaricom_sql_financial_analysis)
+---
 
-</td>
-<td width="50%" valign="top">
+## Four rules I keep
 
-**02 — OLIST E-COMMERCE**
+> **1.** Every figure has a source.<br>
+> **2.** Assumptions are labelled, never hidden.<br>
+> **3.** Limits sit next to the result.<br>
+> **4.** A claim stops where the evidence stops.
 
-### Customers, commerce & delivery
+## Behind the analyst
 
-A relational analysis of 100K+ e-commerce orders, examining customer behaviour, retention, sellers, product categories, reviews and delivery outcomes.
-
-**The analytical angle:** connecting commercial performance with the customer and logistics experience behind it.
-
-**Stack:** PostgreSQL · Power BI · DAX
-
-[Explore the dashboard →](https://github.com/Carl-ctrl-design/olist-powerbi-dashboard)
-
-[Explore the SQL analysis →](https://github.com/Carl-ctrl-design/olist-sql-analysis-project)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**03 — SUPERSTORE**
-
-### Retail sales & profitability
-
-An Excel-based investigation of sales, discounting, profit, regional performance and customer segments, supported by a Power Query workflow and KPI dashboard.
-
-**The analytical angle:** examining the relationship between commercial activity, discounting and profitability.
-
-**Stack:** Excel · Power Query · PivotTables
-
-[Explore the project →](https://github.com/Carl-ctrl-design/superstore-sales-analysis)
-
-</td>
-<td width="50%" valign="top">
-
-**04 — PORTFOLIO BUILD 2026**
-
-### Finance-led analytical work
-
-A developing body of work across valuation, commercial problem-solving, earnings quality, analytical systems, financial risk and AI-assisted research.
-
-**The analytical angle:** moving beyond reporting into deeper financial judgement, investigation and decision support.
-
-**Status:** In development
-
-[View my portfolio →](https://carl-ctrl-design.github.io/)
-
-</td>
-</tr>
-</table>
-
-## 02 / How I work
-
-| Discipline | What that means in practice |
+| | |
 |:--|:--|
-| **Financial analysis** | Financial statements, revenue and cost drivers, profitability, cash flow, budgeting and variance analysis |
-| **Business intelligence** | Data models, KPI logic, DAX, dashboard design and communicating findings |
-| **SQL & data** | PostgreSQL, joins, CTEs, subqueries, window functions, aggregations and data validation |
-| **Spreadsheet modelling** | Excel, Power Query, PivotTables, XLOOKUP, SUMIFS and structured analysis |
-| **Research operations** | ODK, KoboToolbox, survey monitoring, field coordination and data-quality assurance |
-| **Programming & systems** | Python (pandas, Matplotlib), HTML, CSS, JavaScript and workflow automation exploration |
-
-<div align="center">
-
-**TOOLS I USE**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-E6B800?style=flat-square&logo=powerbi&logoColor=222222)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
-![ODK](https://img.shields.io/badge/ODK-3B7A57?style=flat-square)
-![QuickBooks](https://img.shields.io/badge/QuickBooks-2CA01C?style=flat-square&logo=intuitquickbooks&logoColor=white)
-
-</div>
-
-## 03 / Experience
-
-**Finance Account Associate** · Flekc Freight & Logistics  
-*December 2023 – August 2024*
-
-Bookkeeping support, account reconciliations, weekly budget variance reporting, expenditure monitoring, payment follow-up and audit-readiness support. Used QuickBooks and Odoo.
-
-**Research Quality Assurance & Field Operations** · TIFA Research project work
-
-Fieldwork coordination and quality monitoring, including supervision of approximately 5–7 enumerators, ODK workflows, response tracking, duplicate and invalid-record checks, GPS and timestamp reviews, survey logic and reporting.
-
-**Independent Financial Analyst / Finance & Analytics Consultant**  
-*July 2024 – Present*
-
-Independent financial and business analysis, research and practical analytical projects.
-
-## 04 / Education
-
-**Bachelor of Economics** — Kenyatta University  
-2022–2026
-
-**Google Data Analytics Professional Certificate** — Google / Coursera
-
-**Budgeting for Sustainable Development Goals** — United Nations Institute for Training and Research (UNITAR)
-
-## 05 / Currently exploring
-
-- Financial modelling, company valuation and investment research.
-- Earnings quality, financial investigation and risk analysis.
-- Python for analytical workflows and automation.
-- n8n and API-connected processes.
-- Building practical systems that solve real operational problems.
-
----
-
-<div align="center">
-
-### THE PRINCIPLE
-
-*Start with the business question. Test the evidence. Understand the numbers. Explain the decision.*
-
-**CARLTON WAITI**  
-Financial Analyst · Economics, Data & Technology
-
-[Portfolio](https://carl-ctrl-design.github.io/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/carlton-waiti/) &nbsp; · &nbsp; [Get in touch](mailto:carltonwaiti150@gmail.com)
-
-</div>
+| **Finance** | Reconciliations, expenditure monitoring and budget variance reporting at Flekc Freight & Logistics |
+| **Field research** | Data collection and quality work on projects linked to UNICEF Kenya and the ILO |
+| **Tools** | PostgreSQL, Power BI (DAX), Excel (Power Query), Python (pandas), KoboToolbox, ODK |
