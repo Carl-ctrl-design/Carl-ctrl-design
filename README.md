@@ -1,4 +1,4 @@
-<img src="banner.svg" alt="Carlton Waiti, financial analyst in Nairobi. I test what sits behind the reported numbers." width="100%">
+<img src="banner.svg" alt="Carlton Waiti: financial analyst, economics, data, technology and AI. Nairobi. I test what sits behind the reported numbers." width="100%">
 
 <p align="center">
 <a href="https://carl-ctrl-design.github.io/"><b>Portfolio</b></a> &nbsp;|&nbsp;
@@ -90,6 +90,16 @@ Financial and business analysis, research and practical analytical projects.
 | **Spreadsheet modelling** | Excel, Power Query, PivotTables, XLOOKUP, SUMIFS |
 | **Research operations** | ODK, KoboToolbox, survey monitoring and data quality |
 | **Programming** | Python (pandas, Matplotlib), HTML, CSS, JavaScript |
+| **AI and automation** | AI-assisted research and building, n8n workflows, API connections |
+
+## How I think and work with people
+
+| Skill | Where I use it |
+|:--|:--|
+| **Critical thinking** | Testing what a reported number really shows, and saying where the evidence stops |
+| **Communication** | Turning field data into summaries for policy documents, and analysis into dashboards people can read |
+| **Team leadership** | Supervising about 5 to 7 enumerators in the field |
+| **Attention to detail** | Checking duplicates, GPS points, timestamps and survey logic |
 
 ## Education
 
