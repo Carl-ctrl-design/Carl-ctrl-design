@@ -67,10 +67,36 @@ No result is published until the model is complete and checked.
 > **3.** Limits sit next to the result.<br>
 > **4.** A claim stops where the evidence stops.
 
-## Behind the analyst
+## Experience
 
-| | |
+**Finance Account Associate**, Flekc Freight & Logistics · December 2023 to August 2024<br>
+Bookkeeping support, account reconciliations, weekly budget variance reporting, expenditure monitoring and payment follow-up.
+
+**Research Quality Assurance and Field Operations**, TIFA Research project work<br>
+Supervised about 5 to 7 enumerators: response tracking, duplicate and invalid record checks, GPS and timestamp reviews.
+
+**Field research** on projects linked to UNICEF Kenya and the ILO.
+
+**Independent Financial Analyst** · July 2024 to present<br>
+Financial and business analysis, research and practical analytical projects.
+
+## How I work
+
+| Discipline | What that means in practice |
 |:--|:--|
-| **Finance** | Reconciliations, expenditure monitoring and budget variance reporting at Flekc Freight & Logistics |
-| **Field research** | Data collection and quality work on projects linked to UNICEF Kenya and the ILO |
-| **Tools** | PostgreSQL, Power BI (DAX), Excel (Power Query), Python (pandas), KoboToolbox, ODK |
+| **Financial analysis** | Statements, revenue and cost drivers, cash flow, budgets and variances |
+| **Business intelligence** | Data models, DAX, dashboard design and communicating findings |
+| **SQL and data** | PostgreSQL, joins, CTEs, window functions and data validation |
+| **Spreadsheet modelling** | Excel, Power Query, PivotTables, XLOOKUP, SUMIFS |
+| **Research operations** | ODK, KoboToolbox, survey monitoring and data quality |
+| **Programming** | Python (pandas, Matplotlib), HTML, CSS, JavaScript |
+
+## Education
+
+**Bachelor of Economics**, Kenyatta University, 2022 to 2026<br>
+Google Data Analytics Professional Certificate<br>
+Budgeting for Sustainable Development Goals, UNITAR
+
+---
+
+<p align="center"><i>Start with the business question. Test the evidence. Understand the numbers. Explain the decision.</i></p>
