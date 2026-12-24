@@ -1,4 +1,4 @@
-<img src="banner.svg" alt="Carlton Waiti: financial analyst, economics, data, technology and AI. Nairobi. I test what sits behind the reported numbers." width="100%">
+<img src="banner-v2.svg" alt="Carlton Waiti: financial analyst, economics, data, technology and AI. Nairobi. I test what sits behind the reported numbers." width="100%">
 
 <p align="center">
 <a href="https://carl-ctrl-design.github.io/"><b>Portfolio</b></a> &nbsp;|&nbsp;
